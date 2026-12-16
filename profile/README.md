@@ -24,12 +24,11 @@
 
 - [Dify](https://github.com/langgenius/dify) — Connect models, tools, and data in a visual editor. Publish a web app or API.
 - [Graphon](https://github.com/langgenius/graphon) — Build and run workflow graphs in Python.
-- [Dify Plugin SDK](https://github.com/langgenius/dify-plugin-sdks) — Write a tool or model provider in Python.
-- [Dify Plugins](https://github.com/langgenius/dify-plugins) — Browse examples or submit a plugin to the [Dify Marketplace](https://marketplace.dify.ai/).
+- [Dify Docs](https://github.com/langgenius/dify-docs) — Improve tutorials and reference guides in English, Chinese, or Japanese.
 
 ## Community and support
 
-Ask a question in [Discussions](https://github.com/langgenius/dify/discussions), [report a bug](https://github.com/langgenius/dify/issues), or read the [contribution guide](https://github.com/langgenius/dify/blob/main/CONTRIBUTING.md). You can also [improve the docs](https://github.com/langgenius/dify-docs) in English, Chinese, or Japanese.
+Ask a question in [Discussions](https://github.com/langgenius/dify/discussions), [report a bug](https://github.com/langgenius/dify/issues), or read the [contribution guide](https://github.com/langgenius/dify/blob/main/CONTRIBUTING.md).
 
 For enterprise deployments, [compare plans](https://dify.ai/pricing) or contact [business@dify.ai](mailto:business@dify.ai). Already running Dify Premium? See the [AWS maintenance guide](https://docs.dify.ai/en/self-host/deploy/platform-guides/dify-premium).
 
